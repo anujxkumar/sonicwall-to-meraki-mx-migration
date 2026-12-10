@@ -5,6 +5,13 @@
 >
 > **Try it:** [Interactive simulation: SonicWall to Meraki MX cutover](https://anujxkumar.github.io/firewall.html), practise the console steps in a safe, modelled environment.
 
+> [!NOTE]
+> **In plain words:** Replacing an office firewall means rebuilding all of its settings in the new one: networks, rules, port forwards and VPNs. This guide translates a SonicWall's setup into Meraki MX settings and does the swap in one evening, with the old box kept ready as a fallback.
+>
+> **Who it helps:** Anyone replacing a SonicWall with Meraki.  
+> **What you end up with:** The site running on Meraki with the same services, and a tested way back.  
+> **Real-world size:** 1–2 days to build, plus 2–4 hours for the switch-over.
+
 **At a glance**
 
 ```mermaid
