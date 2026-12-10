@@ -2,6 +2,19 @@
 
 > **Use this when:** a SonicWall (TZ/NSa) at a site is being replaced by a Meraki MX (e.g. MX75), and its zones, DHCP, access rules, NAT policies and site-to-site VPNs have to be rebuilt in the Meraki dashboard, usually in one evening cut-over.
 > **Platforms:** SonicOS 6.5/7 (source), Meraki MX (MX 18.x+ firmware), Meraki MS switches or third-party cores (e.g. Nexus vPC pair) · **Effort:** 1–2 days build + 2–4 h cut-over · **Risk:** Medium–High (inbound NAT and third-party VPNs)
+>
+> **Try it:** [Interactive simulation: SonicWall to Meraki MX cutover](https://anujxkumar.github.io/firewall.html), practise the console steps in a safe, modelled environment.
+
+**At a glance**
+
+```mermaid
+flowchart LR
+  A["SonicWall config:<br/>zones, DHCP, NAT, VPN"] --> B["Map to<br/>Meraki MX"]
+  B --> C["Stage MX<br/>in dashboard"]
+  C --> D["Cutover window"]
+  D --> E["Test and<br/>sign off"]
+  D -. "rollback" .-> A
+```
 
 ## Contents
 - [Repository contents](#repository-contents)
