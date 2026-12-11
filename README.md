@@ -23,6 +23,12 @@ flowchart LR
   D -. "rollback" .-> A
 ```
 
+## See it in action
+
+[![SonicWall to Meraki firewall cutover simulation](https://anujxkumar.github.io/assets/shot-firewall-brief.jpg)](https://anujxkumar.github.io/firewall.html)
+
+*SonicWall to Meraki firewall cutover simulation. The simulation uses a fictional company (Contoso) and runs in your browser. [Try it yourself](https://anujxkumar.github.io/firewall.html) (free, no sign-up).*
+
 ## Contents
 - [Repository contents](#repository-contents)
 - [1. Overview & scope](#1-overview--scope)
@@ -187,6 +193,15 @@ Keep the SonicWall configured and powered off but cabled-ready. Rollback = move 
 - [ ] SonicWall `.exp` and decoded CSVs archived; device kept for the rollback period, then wiped
 - [ ] Partner VPN details (peer IPs, subnets, IKE settings) documented
 - [ ] Open items: VPN translation case, uplink redundancy design
+
+## Symptoms and error messages this guide helps with
+
+If you searched for one of these, you're in the right place:
+
+- **Replace a SonicWall with a Cisco Meraki MX**: Config decode and rebuild.
+- **Read a SonicWall export (.exp) file**: Decoding the configuration.
+- **Meraki MX port forwarding and 1:1 NAT**: NAT rebuild.
+- **Meraki MX site-to-site VPN to a non-Meraki peer**: Third-party VPN settings.
 
 ## References
 **Cisco Meraki documentation**
